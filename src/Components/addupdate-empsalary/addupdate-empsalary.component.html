@@ -1,0 +1,288 @@
+<div class="employee-form-add" *ngIf="isempsalaryInd && !isempInd">
+   <div class="employee-form-Container">
+      <div class="emp-header">
+         <h1>Employee Details</h1>
+      </div>
+      <div class="emp-form">
+         <div>
+            <form [formGroup]="employeeForm" (ngSubmit)="onSubmitEmploye()">
+               <div class="emp-form-value">
+                  <label class="emp-label">
+                     <span>Employe ID:</span>
+                     <input formControlName="EMP_Id" type="text" placeholder="Enter Employee No" />
+                  </label>
+                  <div *ngIf="employeeForm.get('EMP_Id')?.invalid && employeeForm.get('EMP_Id')?.touched">
+                     <span>Employe Id is required.</span>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Name:</span>
+                        <input formControlName="EMP_Name" type="text" placeholder="Enter Name" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_Name')?.invalid && employeeForm.get('EMP_Name')?.touched">
+                        <span>Name is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Last Name:</span>
+                        <input formControlName="EMP_LastName" type="text" placeholder="Enter Name" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_LastName')?.invalid && employeeForm.get('EMP_LastName')?.touched">
+                        <span>Last Name is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>EmailID:</span>
+                        <input formControlName="EMP_EmailID" type="text" placeholder="Enter EmailID" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_EmailID')?.invalid && employeeForm.get('EMP_EmailID')?.touched">
+                        <span>EmailID is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Date Of Birth:</span>
+                        <input type="date" id="EMP_DOB" placeholder="Enter DOB"  formControlName="EMP_DOB" />
+                        <!-- <input mwlFlatpickr   [enableTime]="true"[dateFormat]="'Y-m-d H:i'" formControlName="EMP_DOB"  placeholder="Enter DOB" /> -->
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_DOB')?.invalid && employeeForm.get('EMP_DOB')?.touched">
+                        <span>DOB is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                         <label class="emp-label">
+                        <span>Mobile No:</span>
+                        <input formControlName="EMP_MobileNo" type="text" placeholder="Enter Mobile No" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_MobileNo')?.invalid && employeeForm.get('EMP_MobileNo')?.touched">
+                        <span>Mobile No is required.</span>
+                     </div>
+                     </label>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Date Of Join:</span>
+                        <input type="date" id="EMP_JoiningDate" formControlName="EMP_JoiningDate" placeholder="Enter Date of Join" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_JoiningDate')?.invalid && employeeForm.get('EMP_JoiningDate')?.touched">
+                        <span>Date Of Join is required.</span>
+                     </div>
+                  </div>
+               </div>
+                <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Department:</span>
+                        <select id="EMP_Department" formControlName="EMP_Department">
+                        <option *ngFor="let depatment of departmentsList" [value]="depatment.value">
+                                {{ depatment.label }}
+                        </option>
+                        </select>
+                        <!-- <input formControlName="EMP_Department" type="text" placeholder="Enter Department" /> -->
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_Department')?.invalid && employeeForm.get('EMP_Department')?.touched">
+                        <span>Department is required.</span>
+                     </div>
+                  </div>
+                    <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Designation</span>
+                        <input formControlName="EMP_Designation" type="text" placeholder="Enter Designation" />
+                     </label>
+                     <div *ngIf="employeeForm.get('EMP_Designation')?.invalid && employeeForm.get('EMP_Designation')?.touched">
+                        <span>Designation is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="btn-list">
+                  <button type="submit" class="btn-submit">Save</button>
+                  <button type="submit" class="btn-submit" (click)="navtosalrydetails()">Save & Next</button>
+               </div>
+            </form>
+         </div>
+      </div>
+   </div>
+</div>
+<div class="Payslip-form" *ngIf="!isempsalaryInd && !isempInd">
+   <div class="employee-form-Container">
+      <div class="emp-header">
+         <h1>Salary Details</h1>
+      </div>
+      <div class="emp-form">
+         <div>
+            <form [formGroup]="employeeKycForm" (ngSubmit)="onSubmitkycform()">
+               <div class="emp-form-value">
+                  <label class="emp-label">
+                     <span>Employe ID:</span>
+                     <input formControlName="EMP_Id" type="text" placeholder="Enter Employee No" />
+                  </label>
+                  <div *ngIf="employeeKycForm.get('EMP_Id')?.invalid && employeeKycForm.get('EMP_Id')?.touched">
+                     <span>Employe Id is required.</span>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>PAN Number:</span>
+                        <input formControlName="PANNumber" type="text" placeholder="Enter PAN No" />
+                     </label>
+                     <div *ngIf="employeeKycForm.get('PANNumber')?.invalid && employeeKycForm.get('PANNumber')?.touched">
+                        <span>PAN Number is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Aadhaar Number:</span>
+                        <input formControlName="AadhaarNumber" type="text" placeholder="Enter Aadhaar No" />
+                     </label>
+                     <div *ngIf="employeeForm.get('AadhaarNumber')?.invalid && employeeForm.get('AadhaarNumber')?.touched">
+                        <span>Aadhaar Number is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Bank Account Number:</span>
+                        <input formControlName="BankAccountNumber" type="text" placeholder="Enter Bank AccountNo" />
+                     </label>
+                     <div *ngIf="employeeForm.get('BankAccountNumber')?.invalid && employeeForm.get('BankAccountNumber')?.touched">
+                        <span>Bank Account No is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>IFSC Code :</span>
+                        <input formControlName="IFSCCode" type="text" placeholder="Enter IFSC Code " />
+                     </label>
+                     <div *ngIf="employeeForm.get('IFSCCode')?.invalid && employeeForm.get('IFSCCode')?.touched">
+                        <span>IFSC Code is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>UAN :</span>
+                        <input formControlName="UAN" type="text" placeholder="Enter UAN" />
+                     </label>
+                     <div *ngIf="employeeForm.get('UAN')?.invalid && employeeForm.get('UAN')?.touched">
+                        <span>UAN is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>CTC (Package):</span>
+                        <input formControlName="CTC" type="text" placeholder="Enter CTC" />
+                     </label>
+                     <div *ngIf="employeeForm.get('CTC')?.invalid && employeeForm.get('CTC')?.touched">
+                        <span>CTC is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="btn-list">
+                  <button type="Submit" class="btn-submit" (click)="Backtoemp()">Back</button>
+                  <button type="submit" class="btn-submit">Save</button>
+                  <button type="submit" class="btn-submit" (click)="NavtoPayslip()">Save&Next</button>
+               </div>
+            </form>
+         </div>
+      </div>
+   </div>
+</div>
+<div class="Payslip-form" *ngIf="isempInd">
+   <div class="employee-form-Container">
+      <div class="emp-header">
+         <h1>Payslip Details</h1>
+      </div>
+      <div class="emp-form">
+         <div>
+            <form [formGroup]="employeePaySlipForm" (ngSubmit)="onSubmitPayslipfrom()">
+               <div class="emp-form-value">
+                  <label class="emp-label">
+                     <span>EmployeNo:</span>
+                     <input formControlName="EMP_Id" type="text" placeholder="Enter Employee No" />
+                  </label>
+                  <div *ngIf="employeePaySlipForm.get('EMP_Id')?.invalid && employeePaySlipForm.get('EMP_Id')?.touched">
+                     <span>EmployeNo is required.</span>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Basic Salary:</span>
+                        <input formControlName="BasicSalary" type="text" placeholder="Enter Basic Salary" />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('BasicSalary')?.invalid && employeePaySlipForm.get('BasicSalary')?.touched">
+                        <span>Basic Salary is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>HRA:</span>
+                        <input formControlName="HRA" type="text" placeholder="Enter HRA" />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('HRA')?.invalid && employeePaySlipForm.get('HRA')?.touched">
+                        <span>HRA  is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>TotalDeductions:</span>
+                        <input formControlName="TotalDeductions" type="text" placeholder="Enter Total Deductions" />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('TotalDeductions')?.invalid && employeePaySlipForm.get('TotalDeductions')?.touched">
+                        <span>Total Deductions is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Bonus  :</span>
+                        <input formControlName="Bonus" type="text" placeholder="Enter Bonus  " />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('Bonus')?.invalid && employeePaySlipForm.get('Bonus')?.touched">
+                        <span>Bonus is required.</span>
+                     </div>
+                  </div>
+               </div>
+               <div class="emp-section">
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>Overtime Rate Per Hour :</span>
+                        <input formControlName="OvertimeRatePerHour" type="text" placeholder="Enter Overtime Rate Per Hour" />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('OvertimeRatePerHour')?.invalid && employeePaySlipForm.get('OvertimeRatePerHour')?.touched">
+                        <span>Overtime Rate Per Hour is required.</span>
+                     </div>
+                  </div>
+                  <div class="emp-form-value">
+                     <label class="emp-label">
+                        <span>NetPay :</span>
+                        <input formControlName="NetPay" type="text" placeholder="Enter NetPay" />
+                     </label>
+                     <div *ngIf="employeePaySlipForm.get('NetPay')?.invalid && employeePaySlipForm.get('NetPay')?.touched">
+                        <span>CTC is required.</span>
+                     </div>
+                  </div>
+                  <!-- PayRollCompany -->
+               </div>
+               <div class="btn-list">
+                  <button type="submit" class="btn-submit" (click)="Backtoemp()">Back</button>
+                  <button type="submit" class="btn-submit">Save</button>
+               </div>
+            </form>
+         </div>
+      </div>
+   </div>
+</div>

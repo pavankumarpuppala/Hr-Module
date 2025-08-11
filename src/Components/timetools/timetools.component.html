@@ -1,0 +1,41 @@
+<div class="attendance-wrapper">
+  <div class="header">
+    <label>Month:</label>
+    <input type="month" [(ngModel)]="selectedMonth" (change)="loadEmployeeData()" />
+
+    <label>Total Working Days:</label>
+    <input type="number" [(ngModel)]="totalWorkingDays" min="0" />
+  </div>
+
+  <table class="attendance-table">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Employee Name</th>
+        <th>Present Days</th>
+        <th>Leaves Days</th>
+        <th>Remarks</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let emp of employeeList; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ emp.EMP_Name }}</td>
+        <td>
+          <input type="number" [(ngModel)]="emp.LeaveDays" min="0" [max]="totalWorkingDays" />
+        </td>
+        <td>
+          <input type="number" [(ngModel)]="emp.presentDays" min="0" [max]="totalWorkingDays" />
+        </td>
+        <td>
+          <input type="text" [(ngModel)]="emp.remarks" />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="actions">
+    <button (click)="saveAttendance()">Save</button>
+    <button (click)="cancel()">Cancel</button>
+  </div>
+</div>

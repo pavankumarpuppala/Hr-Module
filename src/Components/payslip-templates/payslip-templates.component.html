@@ -1,0 +1,142 @@
+<div class="main-Content">
+    <div class="hearder">
+        <div class="logo">
+            <img src="img/companyLogo.jpg" alt="logo">
+        </div>
+        <div class="header-title">
+            <h2>NovaPay Solutions</h2>
+            <h3>Bengaluru(Karnataka), India</h3>
+            <p>Payslip for <b>April 2024</b></p>
+        </div>
+    </div>
+    <hr style="border: 1px solid black;margin: 5px 0px;">
+    <div class="Sub-bodytext">
+        <div class="sub-text">
+            <p>Employe ID:</p>
+            <span>{{employeInfo?.EMP_No}}</span>
+        </div>
+        <div class="sub-text">
+            <p>UAN:</p>
+            <span>{{employeInfo?.UAN}}</span>
+        </div>
+    </div>
+    <div class="Sub-bodytext">
+        <div class="sub-text">
+            <p>Employe Name:</p>
+            <span>w</span>
+        </div>
+        <div class="sub-text">
+            <p>PF No:</p>
+            <span>{{employeInfo?.EmployeePF}}</span>
+        </div>
+    </div>
+    <div class="Sub-bodytext">
+        <div class="sub-text">
+            <p>Designation:</p>
+            <span>w</span>
+        </div>
+        <div class="sub-text">
+            <p>ESI:</p>
+            <span>{{employeInfo?.EmployeeESI}}</span>
+        </div>
+    </div>
+    <div class="Sub-bodytext">
+        <div class="sub-text">
+            <p>Department:</p>
+            <span>w</span>
+        </div>
+        <div class="sub-text">
+            <p>Bank:</p>
+            <span>{{employeInfo?.BankAccountNumber}}</span>
+        </div>
+    </div>
+    <div class="Sub-bodytext">
+        <div class="sub-text">
+            <p>Date of Joining:</p>
+            <span>w</span>
+        </div>
+        <div class="sub-text">
+            <p>Account No:</p>
+            <span></span>
+        </div>
+    </div>
+    <div class="emptyborder">
+    </div>
+    <div class="emp-salaryvalue">
+        <div> Gross Wages</div>
+        <div>$1400</div>
+        <div>.</div>
+    </div>
+    <div class="emp-salaryvalue">
+        <div>Total Working Days</div>
+        <div>30</div>
+        <div>Leaves</div>
+    </div>
+    <div class="emp-salaryvalue">
+        <div>LOP Days</div>
+        <div>30</div>
+        <div>Paid Days</div>
+    </div>
+    <div class="emptyborder-top">
+
+    </div>
+    <div class="salary-container">
+        <div class="salary-column">
+            <div class="column-header">
+                <p>Earnings</p>
+            </div>
+            <div class="row">
+                <div>Basic Salary</div>
+                <div>{{employeInfo?.BasicSalary}}</div>
+            </div>
+            <div class="row">
+                <div>ConveyanceAllowance</div>
+                <div>{{employeInfo?.ConveyanceAllowance}}</div>
+            </div>
+            <div class="row">
+                <div>HRA</div>
+                <div>{{employeInfo?.HRA}}</div>
+            </div>
+            <div class="row">
+                <div>MedicalAllowance</div>
+                <div>{{employeInfo?.HRA}}</div>
+            </div>
+            <div class="row">
+                <div>NetPayAmount</div>
+                <div>{{employeInfo?.NetPayAmount}}</div>
+            </div>
+        </div>
+        <div class="salary-column-right">
+            <div class="column-header-part">
+                <p>Earnings</p>
+            </div>
+            <div class="row">
+                <div>OneTimeAllowance</div>
+                <div>{{employeInfo?.OneTimeAllowance}}</div>
+            </div>
+            <div class="row">
+                <div>OvertimeHours</div>
+                <div>{{employeInfo?.OvertimeHours}}</div>
+            </div>
+            <div class="row">
+                <div>PerformanceBonus</div>
+                <div>{{employeInfo?.PerformanceBonus}}</div>
+            </div>
+            <div class="row">
+                <div>ProfessionalTax</div>
+                <div>{{employeInfo?.ProfessionalTax}}</div>
+            </div>
+            <div class="row">
+                <div>SpecialAllowance</div>
+                <div>{{employeInfo?.SpecialAllowance}}</div>
+            </div>
+            <div class="row-right">
+                <div>TDS</div>
+                <div>{{employeInfo?.TDS}}</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div style="text-align: right;">
+    <button class="btn-print"(click)="getPayslipDetailsForEmployeeByMonth()" >Print</button>
+</div>

@@ -1,0 +1,207 @@
+<div class="empsalry-form">
+    <div class="salry-from">
+        <div class="emp-container">
+            <div class="emp-header">
+                <div class="header-part">
+                    <h1>{{ selectEmployeData[0]?.EMP_Name }} &nbsp; {{selectEmployeData[0]?.EMP_LastName}}</h1>
+                    <p>{{selectEmployeData[0]?.EMP_Designation}}</p>
+                </div>
+                <div class="header-info">
+                    <div class="header-text">
+                        <label for="">Employe ID </label>
+                        <span> {{selectEmployeData[0]?.EMP_Id}}</span>
+                    </div>
+                    <div class="header-text">
+                        <label for="">EMP_MobileNo </label>
+                        <span> {{selectEmployeData[0]?.EMP_MobileNo!=''?selectEmployeData[0]?.EMP_MobileNo:'-'}}</span>
+                    </div>
+                     <div class="header-text">
+                        <label for="">EmailID </label>
+                        <span>{{selectEmployeData[0]?.EMP_EmailID!=''?selectEmployeData[0]?.EMP_EmailID:'-'}}</span>
+                    </div>
+                    <div class="header-text">
+                        <label for="">Department </label>
+                        <span>
+                            {{selectEmployeData[0]?.EMP_Department!=''?selectEmployeData[0]?.EMP_Department:'-'}}</span>
+                    </div>
+                    <div class="header-text">
+                        <label for="">Designation </label>
+                        <span>
+                            {{selectEmployeData[0]?.EMP_Designation!=''?selectEmployeData[0]?.EMP_Designation:'-'}}</span>
+                    </div>
+                   
+                    <div class="header-text">
+                        <label for="">JoiningDate </label>
+                        <span>
+                            {{selectEmployeData[0]?.EMP_JoiningDate!=''?selectEmployeData[0]?.EMP_JoiningDate:'-'}}</span>
+                    </div>
+                    <div class="header-text p-b-20">
+                        <label for="">PayRollCompany </label>
+                        <span>
+                            {{selectEmployeData[0]?.PayRollCompany!=''?selectEmployeData[0]?.PayRollCompany:'-'}}</span>
+                    </div>
+                </div>
+
+            </div>
+            <div class="emp-salaryinfo">
+                <div>
+                    <div class="emp-salary-text">
+                        <h1>KYC and Bank Information</h1>
+                    </div>
+                    <div class="emp-leave-text">
+                        <div class="emp-leave-textMain">
+                            <span>Kyc Details</span>
+                            <span></span>
+                        </div>
+                        <div class="emp-leave-textsub">
+                            <span>PAN Number</span>
+                            <span>{{ selectEmployeData[0]?.PANNumber!=''? selectEmployeData[0]?.PANNumber:'-'}}</span>
+                        </div>
+                        <div class="emp-leave-textsub">
+                            <span>Aadhaar Number </span>
+                            <span>{{ selectEmployeData[0]?.AadhaarNumber!=''?selectEmployeData[0]?.AadhaarNumber:'-'}}</span>
+                        </div>
+                        <div class="emp-leave-textsub">
+                            <span>Bank Account Number </span>
+                            <span>{{selectEmployeData[0]?.BankAccountNumber!=''?selectEmployeData[0]?.BankAccountNumber:'-'}}</span>
+                        </div>
+                        <div class="emp-leave-textsub">
+                            <span>IFSC Code</span>
+                            <span>{{selectEmployeData[0]?.IFSCCode!=''?selectEmployeData[0]?.IFSCCode:'-'}} </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="emp-salaryinfo">
+                <div>
+                    <div class="emp-salary-text">
+                        <h1>Year-to-Date Totals</h1>
+                    </div>
+                    <div class="emp-salary-sub">
+                        <div class="emp-salary-subpart">
+                            <p>Taxable Net Income</p>
+                            <p>₹18,818.95</p>
+                        </div>
+                        <div class="emp-salary-subpart">
+                            <span>Gross Salary</span>
+                            <span>₹25,635.98</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="emp-container-leave">
+            <div class="emp-leave">
+                <div class="emp-leave-header">
+                    <h1>Salary Details</h1>
+                    <p>Available leave: <b>18 days Per Year</b></p>
+                </div>
+                <div class="emp-salary-sub">
+                    <div class="emp-salary-subpart">
+                        <p>Gross salary</p>
+                        <p>₹{{selectEmployeData[0]?.BasicSalary!=''?selectEmployeData[0]?.BasicSalary:'0'}}</p>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <p for="">CTC</p>
+                        <span> ₹{{selectEmployeData[0]?.CTC!=''?selectEmployeData[0]?.CTC:'0'}}</span>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <p>HRA</p>
+                        <p>₹{{selectEmployeData[0]?.HRA!=''?selectEmployeData[0]?.HRA:'0'}}</p>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <p>Bonus</p>
+                        <p>₹{{selectEmployeData[0]?.Bonus!=''?selectEmployeData[0]?.Bonus:'0'}}</p>
+                    </div>
+
+                    <div class="emp-salary-subpart">
+                        <span>Salary before tax</span>
+                        <span>₹{{selectEmployeData[0]?.NetPay!=''?selectEmployeData[0]?.NetPay:'0'}}</span>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <span>Withholding tax (9.90%) </span>
+                        <span> ₹{{selectEmployeData[0]?.TotalDeductions!=''?selectEmployeData[0]?.TotalDeductions:'0'}}</span>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <span>Net salary after tax</span>
+                        <span>₹{{selectEmployeData[0]?.NetPay-selectEmployeData[0]?.TotalDeductions}}</span>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <span for="">Basic Salary</span>
+                        <span> ₹{{selectEmployeData[0]?.BasicSalary!=''?selectEmployeData[0]?.BasicSalary:'0'}}</span>
+                    </div>
+
+                    <div class="emp-salary-subpart">
+                        <span for="">Overtime Rate Per Hour </span>
+                        <span> ₹{{selectEmployeData[0]?.OvertimeRatePerHour!=''?selectEmployeData[0]?.BasicSalary:'0'}}</span>
+                    </div>
+                    <div class="emp-salary-subpart">
+                        <span for="">Net salary after tax</span>
+                        <span> ₹0</span>
+                    </div>
+                    <div class="header-bttom">
+                        <span>Your net salary will be transferred on:Month-30 </span>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="emp-leave">
+                <div class="emp-leave-header">
+                    <h1>Leave Information</h1>
+                    <p>Available leave: <b>15.8 days</b></p>
+                    <p>Leave taken this month: <b>0</b></p>
+                </div>
+                <hr>
+                <div class="emp-leave-text">
+                    <div class="emp-leave-textMain">
+                        <span>CP N-1 (Previous Year's Paid Leave):</span>
+                        <span></span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Earned</span>
+                        <span>30 days</span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Taken </span>
+                        <span>5 days</span>
+                    </div>
+                </div>
+                <hr>
+                <div class="emp-leave-text">
+                    <div class="emp-leave-textMain">
+                        <span>CP</span>
+                        <span>5 days</span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Earned</span>
+                        <span>30 days</span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Taken </span>
+                        <span>5 days</span>
+                    </div>
+                </div>
+                <hr>
+                <div class="emp-leave-text">
+                    <div class="emp-leave-textMain">
+                        <span>RTT</span>
+                        <span>5 days</span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Earned</span>
+                        <span>30 days</span>
+                    </div>
+                    <div class="emp-leave-textsub">
+                        <span>Taken </span>
+                        <span>5 days</span>
+                    </div>
+                </div>
+            </div>
+            <div class="emp-leave">
+                <div>
+                    <img src="" alt="">
+                </div>
+            </div> -->
+        </div>
+    </div>
+</div>

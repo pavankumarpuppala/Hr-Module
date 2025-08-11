@@ -1,0 +1,139 @@
+.main-Content {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
+
+.hearder {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    /* padding-left: 100px; */
+    padding: 10px;
+}
+
+.logo>img {
+    height: 100px;
+    width: 100px;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    padding-top: 10px;
+    padding-left: 40px;
+}
+
+.header-title>h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.header-title>h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.Sub-bodytext {
+    display: flex;
+    flex: 1;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.sub-text {
+    display: flex;
+    flex: 1;
+    padding-left: 5px;
+}
+
+.emptyborder {
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    height: 30px;
+}
+
+.emp-salaryvalue {
+    display: flex;
+    border-bottom: 2px solid black;
+    justify-content: space-between;
+}
+
+.emp-salaryvalue>div {
+    width: 25%;
+    border-right: 2px solid black;
+}
+
+.emp-salaryvalue>div:last-child {
+    border-right: none;
+}
+
+.salary-container {
+    display: flex;
+}
+
+.salary-column {
+    flex: 1;
+    border-right: 2px solid black;
+}
+
+.salary-column-right {
+    flex: 1;
+}
+
+.column-header {
+    font-weight: bold;
+    font-size: 16px;
+    border-bottom: 2px solid #000;
+    text-align: center;
+}
+
+.column-header-part {
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    border-bottom: 2px solid #000;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    border-right: 2px solid #000;
+}
+
+.row>div {
+    width: 50%;
+    text-align: center;
+    border-right: 2px solid black;
+}
+
+.row-right {
+    display: flex;
+    justify-content: space-between;
+}
+
+.row-right>div {
+    width: 50%;
+    text-align: center;
+}
+
+.btn-print {
+    width: 100px;
+    background-color: #0f6cbd;
+    color: #fff;
+    border: none;
+    border-radius: 2px;
+    margin: 0px 5px 5px 0px;
+    padding: 4px;
+}

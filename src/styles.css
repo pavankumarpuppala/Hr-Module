@@ -1,1 +1,48 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+    margin: 0;
+    padding: 0;
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.p-button-icon-only {
+    color: red !important;
+    margin-top: 6px !important;
+}
+
+.custom-dialog {
+    border: 3px solid black !important;
+    overflow-y: hidden !important;
+    overflow-x: hidden;
+    background-color: #f4f4f4 !important;
+    border-radius: 10px !important;
+    padding: 5px !important;
+}
+
+.p-icon {
+    width: 20px !important;
+}
+
+.p-dialog-content {
+    overflow-y: hidden !important;
+    background-color: #fff !important;
+    margin: 5px 10px !important;
+
+}
+
+.p-dialog-header {
+    padding: 5px 10px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    background-color: #ffff !important;
+    margin: 5px 10px !important;
+    border-radius: 5px !important;
+    height: 30px;
+}
+
+.p-dialog-title {
+    padding: 10px 20px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}

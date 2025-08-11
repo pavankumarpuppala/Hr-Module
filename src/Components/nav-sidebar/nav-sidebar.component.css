@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-form {
+    width: 200px;
+}
+
+.sideNavBar {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    padding: 2px;
+    align-items: start;
+}
+
+.sidebar-icon {
+    height: 20px;
+    width: 20px;
+}
+
+.sidebar-name {
+    display: flex;
+    gap: 10px;
+    padding: 10px 10px 10px 10px;
+    align-items: center;
+    justify-content: start;
+    width: 90%;
+}
+
+.active {
+    /* background-color: #62ABF5; */
+    background-color:  #B4D6FA;
+    border-radius: 4px;
+    width: 98%;
+    font-weight: 600;
+}
+

@@ -1,0 +1,112 @@
+<div class="month-slip">
+    <div class="slip-hearder">
+        <div class="slip-profilepic">
+            <!-- <img src="img/NoDataFound.webp" alt=""> -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M4 22C4 17.5817 7.58172 14 12 14C16.4183 14 20 17.5817 20 22H18C18 18.6863 15.3137 16 12 16C8.68629 16 6 18.6863 6 22H4ZM12 13C8.685 13 6 10.315 6 7C6 3.685 8.685 1 12 1C15.315 1 18 3.685 18 7C18 10.315 15.315 13 12 13ZM12 11C14.21 11 16 9.21 16 7C16 4.79 14.21 3 12 3C9.79 3 8 4.79 8 7C8 9.21 9.79 11 12 11Z">
+                </path>
+            </svg>
+        </div>
+        <div class="slip-Name">
+            <div>
+                <label class="emp-name">
+                    <h1>{{employeInfo?.EMP_No}}</h1>
+                    <h1>VENKATESH A</h1>
+                </label>
+                <p>Software Engineer</p>
+            </div>
+            <div class="emp-btn">
+                <button class="btn-refresh">Refresh</button>
+                <button class="btn-check">Check</button>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="slip-body">
+        <div class="slip-box light-blue">
+            <h2 class="light-blue">65.00</h2>
+            <p class="m-t light-blue">Total Earning</p>
+        </div>
+        <div class="slip-box light-green">
+            <h2 class="light-green">65.00</h2>
+            <p class="m-t light-green">Total Earning</p>
+        </div>
+        <div class="slip-box light-pink">
+            <h2 class="light-pink">65.00</h2>
+            <p class="m-t light-pink">Total Earning</p>
+        </div>
+         <div class="slip-box light-yellow">
+            <h2 class="light-yellow">65.00</h2>
+            <p class="m-t light-yellow">Total Earning</p>
+        </div>
+         <div class="slip-box light-Lavender">
+            <h2 class="light-Lavender">65.00</h2>
+            <p class="m-t light-Lavender">Total Earning</p>
+        </div>
+    </div> -->
+    <div class="slip-bottom">
+        <div class="emp-earningheader">
+            <h2>Earnings</h2>
+            <hr>
+            <div class="emp-earning">
+                <div class="emp-earningtext">
+                    <p>Basic Pay</p>
+                    <span>{{employeInfo?.BasicSalary}}</span>
+                </div>
+                <div class="emp-earningtext">
+                    <p>Conveyance Allowance</p>
+                    <span>{{employeInfo?.ConveyanceAllowance}}</span>
+                </div>
+                <div class="emp-earningtext">
+                    <p>HRA</p>
+                    <span>{{employeInfo?.HRA}}</span>
+                </div>
+                <div class="emp-earningtext">
+                    <p>Medical Allowance</p>
+                    <span>{{employeInfo?.MedicalAllowance}}</span>
+                </div>
+            </div>
+            <div class="emp-bottom">
+                <div class="emp-Totalearing">
+                    <p>NetPay Amount</p>
+                    <span>{{employeInfo?.NetPayAmount}} </span>
+                </div>
+            </div>
+        </div>
+        <div class="emp-earningheader">
+            <h2>Duduction</h2>
+            <hr>
+            <div class="emp-earning">
+                <div class="emp-earningtext">
+                    <p>OneTime Allowance</p>
+                    <span>{{employeInfo?.OneTimeAllowance}}</span>
+                </div>
+                <div class="emp-earningtext">
+                    <p>Overtime Hours</p>
+                    <span>{{employeInfo?.OvertimeHours}}</span>
+                </div>
+
+                <div class="emp-earningtext">
+                    <p>Performance Bonus</p>
+                    <span>{{employeInfo?.PerformanceBonus}}</span>
+                </div>
+                <div class="emp-earningtext">
+                    <p>Professional Tax</p>
+                    <span>{{employeInfo?.ProfessionalTax}}</span>
+                </div>
+            </div>
+            <div class="emp-bottom">
+                <div class="emp-Totalearing">
+                    <p>Special Allowance</p>
+                    <span>{{employeInfo?.SpecialAllowance}} </span>
+                </div>
+                <div class="emp-Totalearing">
+                    <p>TDS</p>
+                    <span>{{employeInfo?.TDS}} </span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
